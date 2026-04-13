@@ -1,0 +1,308 @@
+.user-body
+{
+margin:0;
+font-family:Segoe UI, sans-serif;
+background:linear-gradient(135deg,#fdf6e3,#e4f3ec);
+}
+
+
+
+/* header */
+
+.user-header
+{
+background:#3aa76d;
+color:white;
+padding:20px 45px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0px 5px 18px rgba(0,0,0,0.15);
+}
+
+
+.user-title
+{
+font-size:26px;
+font-weight:bold;
+letter-spacing:1px;
+}
+
+
+
+/* logout button */
+
+.logout-btn
+{
+background:white;
+color:#3aa76d;
+padding:10px 22px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+
+.logout-btn:hover
+{
+background:#e9f7f0;
+}
+
+
+
+/* container */
+
+.user-container
+{
+width:95%;
+margin:auto;
+padding-top:35px;
+}
+
+
+
+/* section card */
+
+.section-card
+{
+background:white;
+padding:30px;
+margin-top:35px;
+border-radius:14px;
+box-shadow:0px 6px 20px rgba(0,0,0,0.08);
+animation:fadeIn 0.5s ease;
+}
+
+
+
+/* section title */
+
+.section-title
+{
+font-size:24px;
+margin-bottom:18px;
+color:#3aa76d;
+font-weight:bold;
+border-left:6px solid #3aa76d;
+padding-left:12px;
+}
+
+
+
+/* search bar styling */
+
+.search-box
+{
+width:340px;
+padding:12px 16px;
+margin-bottom:20px;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:15px;
+outline:none;
+transition:0.3s ease;
+background:#fafafa;
+box-shadow:0px 2px 6px rgba(0,0,0,0.08);
+}
+
+
+.search-box:focus
+{
+border-color:#3aa76d;
+background:white;
+box-shadow:0px 0px 8px rgba(58,167,109,0.35);
+}
+
+
+
+/* table layout */
+
+.user-table
+{
+width:100%;
+border-collapse:separate;
+border-spacing:0;
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0px 4px 14px rgba(0,0,0,0.08);
+}
+
+
+
+/* table headers */
+
+.user-table th
+{
+background:#3aa76d;
+color:white;
+padding:18px 28px;
+text-align:left;
+font-size:15px;
+}
+
+
+
+/* table cells */
+
+.user-table td
+{
+padding:18px 28px;
+border-bottom:1px solid #eee;
+font-size:15px;
+}
+
+
+
+/* remove last border */
+
+.user-table tr:last-child td
+{
+border-bottom:none;
+}
+
+
+
+/* hover row */
+
+.user-table tr:hover
+{
+background:#f4fbf7;
+}
+
+
+
+/* action column center */
+
+.user-table th:last-child,
+.user-table td:last-child
+{
+text-align:center;
+width:180px;
+}
+
+
+
+/* rent button */
+
+.rent-btn
+{
+background:#3aa76d;
+color:white;
+padding:8px 18px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-size:14px;
+transition:0.3s;
+}
+
+
+.rent-btn:hover
+{
+background:#2e8b57;
+}
+
+
+
+/* return button */
+
+.return-btn
+{
+background:#ffc107;
+color:black;
+padding:8px 18px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-size:14px;
+transition:0.3s;
+}
+
+
+.return-btn:hover
+{
+background:#e0a800;
+}
+
+
+
+/* toast notification */
+
+.toast
+{
+position:fixed;
+bottom:35px;
+right:35px;
+background:#3aa76d;
+color:white;
+padding:15px 25px;
+border-radius:10px;
+box-shadow:0px 6px 18px rgba(0,0,0,0.25);
+opacity:0;
+transform:translateY(40px);
+transition:0.5s ease;
+}
+
+
+.toast.show
+{
+opacity:1;
+transform:translateY(0);
+}
+
+
+
+/* animation */
+
+@keyframes fadeIn
+{
+from
+{
+opacity:0;
+transform:translateY(-20px);
+}
+
+to
+{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+
+
+/* responsive layout */
+
+@media(max-width:900px)
+{
+
+.user-header
+{
+flex-direction:column;
+gap:12px;
+text-align:center;
+}
+
+
+.section-title
+{
+font-size:22px;
+}
+
+
+.search-box
+{
+width:100%;
+}
+
+
+.user-table th,
+.user-table td
+{
+padding:12px;
+font-size:13px;
+}
+
+}
